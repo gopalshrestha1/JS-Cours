@@ -1,2 +1,0 @@
-# JS-Cours
-JS Course
